@@ -1351,6 +1351,42 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
             "共有 {count} 個引擎命令可用。請參閱 docs/mcp.md 與 docs/control-protocol.md。"
         }
         "{subarray} can contain only one column" => "{subarray} 只能包含一欄",
+        "100% Stacked Line" => "百分比堆疊折線圖",
+        "100% Stacked Line with Markers" => "含資料標記的百分比堆疊折線圖",
+        "2-Color Scale" => "雙色色階",
+        "3-Color Scale" => "三色色階",
+        "A calculated field can't use Distinct Count." => "計算欄位不能使用相異計數。",
+        "Add or Remove Selection" => "新增或移除選取範圍",
+        "Distinct Count" => "相異計數",
+        "Edit Formatting Rule" => "編輯格式化規則",
+        "Edit the Rule Description" => "編輯規則說明",
+        "Extend Selection" => "延伸選取範圍",
+        "Format Style:" => "格式樣式：",
+        "Format all cells based on their values" => "根據其值格式化所有儲存格",
+        "Format only cells that contain" => "只格式化包含下列的儲存格",
+        "Format only top or bottom ranked values" => "只格式化排在最前面或最後面的值",
+        "Format only unique or duplicate values" => "只格式化唯一或重複的值",
+        "Format only values that are above or below average" => "只格式化高於或低於平均的值",
+        "Formula" => "公式",
+        "Growth Trend" => "等比級數趨勢",
+        "Highest value" => "最高值",
+        "Linear Trend" => "等差級數趨勢",
+        "Lowest value" => "最低值",
+        "Midpoint" => "中間點",
+        "More Rules…" => "其他規則…",
+        "More entries not shown" => "還有更多項目未顯示",
+        "New Formatting Rule" => "新增格式化規則",
+        "Paste Special|Add" => "加",
+        "Percentile" => "百分位數",
+        "Print Selection" => "列印選取範圍",
+        "Select a Rule Type" => "選取規則類型",
+        "Summarize by Distinct Count" => "以相異計數摘要",
+        "Text to Columns|Comma" => "逗號",
+        "This rule type isn't available yet." => "此規則類型尚未提供。",
+        "This workbook has a PivotTable with a Distinct Count value field. In the .xlsx file it is stored as a plain Count plus a marker that only GridCraft reads, so Excel's Refresh turns it into a plain count." => {
+            "此活頁簿中有值欄位為「相異計數」的樞紐分析表。在 .xlsx 檔案中，它會儲存為一般計數，並附上只有 GridCraft 能讀取的標記，因此在 Excel 中重新整理後會變成一般計數。"
+        }
+        "Use a formula to determine which cells to format" => "使用公式來決定要格式化哪些儲存格",
         _ => return None,
     })
 }
