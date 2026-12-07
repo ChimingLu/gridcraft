@@ -1387,6 +1387,8 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
             "此活頁簿中有值欄位為「相異計數」的樞紐分析表。在 .xlsx 檔案中，它會儲存為一般計數，並附上只有 GridCraft 能讀取的標記，因此在 Excel 中重新整理後會變成一般計數。"
         }
         "Use a formula to determine which cells to format" => "使用公式來決定要格式化哪些儲存格",
+        "Cumulative %" => "累計 %",
+        "Pareto" => "柏拉圖",
         _ => return None,
     })
 }
